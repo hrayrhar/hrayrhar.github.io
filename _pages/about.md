@@ -1,6 +1,6 @@
 ---
 permalink: /
-excerpt: "About me"
+excerpt: "Senior Research Scientist at Google DeepMind working on large language model architectures, efficient pretraining, long context, and reasoning."
 title: About me
 author_profile: true
 redirect_from: 
