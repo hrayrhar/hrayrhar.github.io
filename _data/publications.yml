@@ -413,7 +413,7 @@
     than an hour even when the data is truly high-dimensional (like an fMRI instance with 10^5 variables
     and 20 time periods).
 
-- title: "Mixhop: Higher-order graph convolution architectures via sparsified neighborhood mixing"
+- title: "MixHop: Higher-order graph convolution architectures via sparsified neighborhood mixing"
   authors: "Sami Abu-El-Haija, Bryan Perozzi, Amol Kapoor, Nazanin Alipourfard, Kristina Lerman, <i>Hrayr Harutyunyan</i>, Greg Ver Steeg, Aram Galstyan"
   venue: "ICML'19"
   selected: false
