@@ -12,6 +12,10 @@
     - label: "code"
       url: "https://github.com/raymin0223/mixture_of_recursions"
   bibtex: "/files/bibtex/mor.bib"
+  tldr: >
+    Introduces a looped Transformer with adaptive token-level routing and selective KV caching so each
+    token uses only as many recursion steps as needed, improving the quality–compute–throughput
+    trade-off across 135M–1.7B LMs over vanilla and fixed-depth recursive baselines.
   abstract: >
     Scaling language models unlocks impressive capabilities, but the accompanying computational and
     memory demands make both training and deployment expensive. Existing efficiency efforts typically
@@ -42,6 +46,10 @@
     - label: "code"
       url: "https://github.com/alperengozeten/CoT2"
   bibtex: "/files/bibtex/cot2.bib"
+  tldr: >
+    Formalizes continuous-valued chain-of-thought (CoT<sup>2</sup>) for parallel multi-path reasoning,
+    introducing distribution-matching supervision and multi-token sampling for RL that outperform
+    discrete CoT and COCONUT on search-intensive reasoning tasks.
   abstract: >
     Modern language models generate chain-of-thought traces by autoregressively sampling tokens from a
     finite vocabulary. While this discrete sampling has achieved remarkable success, conducting
@@ -69,6 +77,10 @@
   paper_url: "https://openreview.net/forum?id=WwpYSOkkCt"
   paper_label: "paper"
   bibtex: "/files/bibtex/rrt.bib"
+  tldr: >
+    Converts pretrained LLMs into compact looped Transformers via layer tying relaxed with depth-wise
+    LoRA modules, recovering most full-model accuracy (e.g., on Gemma 2B) while enabling Continuous
+    Depth-wise Batching for early-exit inference.
   abstract: >
     Large language models (LLMs) are expensive to deploy. Parameter sharing offers a possible path
     towards reducing their size and cost, but its effectiveness in modern LLMs remains fairly limited.
@@ -192,6 +204,10 @@
   paper_url: "https://openreview.net/forum?id=8jU7wy7N7mA"
   paper_label: "paper"
   bibtex: "/files/bibtex/supervision-complexity.bib"
+  tldr: >
+    Introduces <i>supervision complexity</i>—the alignment between teacher targets and the student's
+    neural tangent kernel—to explain why temperature scaling and early-stopped teachers improve
+    distillation, and uses it to motivate progressive online distillation.
   abstract: >
     Despite the popularity and efficacy of knowledge distillation, there is limited understanding of why
     it helps. In order to study the generalization behavior of a distilled student, we propose a new
@@ -237,6 +253,10 @@
     - label: "code 2"
       url: "https://github.com/TigranGalstyan/wilds"
   bibtex: "/files/bibtex/dom-gen.bib"
+  tldr: >
+    Decomposes out-of-distribution test error into four interpretable failure modes, revealing why
+    domain-invariant representation methods can degrade on unseen domains and showing that tuning a
+    linear head on strong pretrained features can substantially outperform them.
   abstract: >
     We propose an evaluation framework for domain generalization algorithms that allows decomposition of
     the test error into components capturing distinct aspects of generalization. We show that the
@@ -260,6 +280,10 @@
     - label: "code"
       url: "https://github.com/hrayrhar/f-CMI"
   bibtex: "/files/bibtex/fcmi.bib"
+  tldr: >
+    Derives prediction-space conditional mutual information (<i>f-CMI</i>) generalization bounds that
+    tighten weight-based bounds, remain non-vacuous for deterministic learners, and track deep learning
+    generalization gaps in practice.
   abstract: >
     We derive information-theoretic generalization bounds for supervised learning algorithms based on
     the information contained in predictions rather than in the output of the training algorithm. These
@@ -384,6 +408,10 @@
     - label: "code"
       url: "https://github.com/YerevaNN/mimic3-benchmarks"
   bibtex: "/files/bibtex/mimic.bib"
+  tldr: >
+    Establishes four standardized clinical time-series benchmarks on MIMIC-III (in-hospital mortality,
+    decompensation, length of stay, and phenotyping) with open-source pipelines and linear, channel-wise
+    LSTM, and multitask baselines.
   abstract: >
     The progress in machine learning for healthcare research has been difficult to measure because of
     the absence of publicly available benchmark data sets. To address this problem, we propose four

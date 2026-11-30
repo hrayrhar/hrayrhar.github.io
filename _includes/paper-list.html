@@ -18,7 +18,7 @@
   <div class="paper-authors">{{ paper.authors }}</div>
   <div class="paper-title"><b>{{ paper.title }}</b></div>
   <div class="paper-meta">{{ paper.venue }}{% if paper.honor %} <span class="paper-honor">{{ paper.honor }}</span>{% endif %}, [<a href="{{ paper.paper_url }}">{{ paper.paper_label }}</a>{% if paper.code %}{% for c in paper.code %}, <a href="{{ c.url }}">{{ c.label }}</a>{% endfor %}{% endif %}, <a href="{{ base_path }}{{ paper.bibtex }}" target="_self">bibTeX</a>]</div>
-  <div class="paper-short-summary">{{ paper.abstract }}</div>
+  <div class="paper-short-summary">{{ paper.tldr | default: paper.abstract }}</div>
   </div>
 </div>
 </div>
