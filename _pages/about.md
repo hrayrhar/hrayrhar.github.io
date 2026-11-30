@@ -159,6 +159,24 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
 <hr style="margin: 1.5em">
 
 <div class="paper-image-text-pair">
+<img class="paper-image" src="/images/meta-learning.png" alt="Piecewise power law performance prediction">
+<div class="paper-text">
+  Achin Jain, Gurumurthy Swaminathan, Paolo Favaro, Hao Yang, Avinash Ravichandran, <i>Hrayr Harutyunyan</i>, Alessandro Achille, Onkar Dabeer, Bernt Schiele, Ashwin Swaminathan, Stefano Soatto
+ <br>
+  <b>A Meta-Learning Approach to Predicting Performance and Data Requirements</b>
+  <br>
+  CVPR 2023, [<a href="https://arxiv.org/abs/2303.01598">paper</a>,
+  <a href="/files/bibtex/meta-learning.bib" target="_self">bibTeX</a>]
+  <br><br>
+  <div class="paper-short-summary">
+  We propose an approach to estimate the number of samples required for a model to reach a target performance. We find that the power law, the de facto principle to estimate model performance, leads to large error when using a small dataset (e.g., 5 samples per class) for extrapolation. This is because the log-performance error against the log-dataset size follows a nonlinear progression in the few-shot regime followed by a linear progression in the high-shot regime. We introduce a novel piecewise power law (PPL) that handles the two data regimes differently. To estimate the parameters of the PPL, we introduce a random forest regressor trained via meta learning that generalizes across classification/detection tasks, ResNet/ViT based architectures, and random/pre-trained initializations. The PPL improves the performance estimation on average by 37% across 16 classification and 33% across 10 detection datasets, compared to the power law. We further extend the PPL to provide a confidence bound and use it to limit the prediction horizon that reduces over-estimation of data by 76% on classification and 91% on detection datasets.
+  </div>
+</div>
+</div>
+
+<hr style="margin: 1.5em">
+
+<div class="paper-image-text-pair">
 <img class="paper-image" src="/images/supervision-complexity.png" alt="Supervision complexity plot">
 <div class="paper-text">
   <i>Hrayr Harutyunyan</i>, Ankit Singh Rawat, Aditya Krishna Menon, Seungyeon Kim, Sanjiv Kumar
