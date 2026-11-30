@@ -14,36 +14,38 @@ My work at Google has included extending model context length by over 30x, contr
 I obtained my Ph.D. in Computer Science from the University of Southern California, where I was fortunate to be advised by [Aram Galstyan](https://www.isi.edu/people/galstyan/about) and [Greg Ver Steeg](https://www.isi.edu/people/gregv/about). My [thesis](https://arxiv.org/abs/2306.15918) was on information stored in neural network weights or activations, and its connections to generalization, memorization, stability and learning dynamics. Prior to USC, I received my M.S. and B.S. degrees in Applied Mathematics and Computer Science from Yerevan State University.
 When I'm not training models, I enjoy reading, cinema, playing pool, and exploring NYC.
 
-## Recent Highlights
-- **\[Apr 2026\]** [In-context Learning in Presence of Spurious Correlations](https://arxiv.org/abs/2410.03140) accepted at TMLR (with J2C certification, to be presented at NeurIPS 2026)!
-- **\[Jan 2026\]** [Continuous Chain of Thought Enables Parallel Exploration and Reasoning](https://arxiv.org/abs/2505.23648) accepted at ICLR 2026!
-- **\[Sept 2025\]** [Mixture-of-recursions: Learning dynamic recursive depths for adaptive token-level computation](https://arxiv.org/abs/2507.10524) accepted at NeurIPS 2025!
-- **\[Summer 2025\]** Hosted interns [M. Emrullah Ildiz](https://scholar.google.com/citations?user=-Mt1UfUAAAAJ&hl=tr) and [Zhiwei Xu](https://scholar.google.com/citations?user=XzQRU3MAAAAJ&hl=en), and collaborated with intern [Hanseul Cho](https://hanseuljo.github.io/), on improved Transformer architectures (patent application filed) and in-context learning.
-- **\[Jan 2025\]** [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://openreview.net/forum?id=WwpYSOkkCt) accepted at ICLR 2025!
-- **\[Summer 2024\]** Worked with 2 interns: [Asher Trockman](https://ashertrockman.com/) and [Sangmin Bae](https://www.raymin0223.com/).
-- **\[Feb, 2023\]** Presented my work [\[slides\]](/files/KAUST_Feb_2023_Presentation.pdf) at [Rising Stars in AI Symposium 2023](https://cemse.kaust.edu.sa/ai/aii-symp-2023) at KAUST in Saudi Arabia.
+## Highlights
 
-<div id="old-updates-dropdown">
-<a href="#" class="dropdown-button">Old Highlights</a>
-<ul id="old-updates-list" style="display: none;">
-    <li><b>[July 17, 2023]</b> Excited to share that I have joined Google NYC as a Research Scientist!</li>
-    <li><b>[June 16, 2023]</b> I have graduated from USC with a PhD in Computer Science!</li>
-    <li><b>[Jan 21, 2023]</b> Our <a href="https://openreview.net/forum?id=8jU7wy7N7mA">work</a>  "Supervision Complexity and its Role in Knowledge Distillation" was accepted to ICLR 2023.</li>
-    <li><b>[Aug 3, 2022]</b> Our <a href="https://arxiv.org/abs/2205.06915">work</a>  "Formal limitations of sample-wise information-theoretic generalization bounds" was accepted to the 2022 IEEE Information Theory Workshop conference.</li>
-    <li><b>[May 16, 2022]</b> Started a summer internship at Google Research, New York. Will be working with Ankit Singh Rawat and Aditya Menon.</li>
-    <li><b>[March 2, 2022]</b> Our <a href="https://arxiv.org/abs/2111.13733">work</a> "Failure Modes of Domain Generalization Algorithms" was accepted to CVPR 2022 (Oral).</li>
-    <li><b>[Sept. 28, 2021]</b> Our <a href="https://arxiv.org/abs/2110.01584v2">work</a> "Information-theoretic generalization bounds for black-box learning algorithms" was accepted to NeurIPS 2021.</li>
-    <li><b>[May 17, 2021]</b> Started a summer internship at AWS Custom Labels team. Will be working with Alessandro Achille and Avinash Ravichandran.</li>
-    <li><b>[Jan. 12, 2021]</b> Our <a href="https://arxiv.org/abs/2101.06640">work</a> "Estimating informativeness of samples with Smooth Unique Information" got accepted to ICLR 2021.</li>
-    <li><b>[Oct. 20, 2020]</b> Received a free NeurIPS 2020 registration by making it to the list of the top 10% of high-scoring reviewers.</li>
-    <li><b>[June 3, 2020]</b> Our <a href="https://arxiv.org/abs/2002.07933">work</a> "Improving generalization by controlling label-noise information in neural network weights" got accepted to ICML 2020.</li>
-    <li><b>[May 18, 2020]</b> Starting a summer internship at AWS Custom Labels team. Going to work with Alessandro Achille, Avinash Ravichandran, and Orchid Majumder!</li>
-    <li><b>[Jan. 3, 2020]</b> I will be TA-ing CSCI 270: "introduction to algorithms and theory of computing" taught by Prof. <a href="https://viterbi.usc.edu/directory/faculty/Shamsian/Shahriar">Shahriar Shamsian</a> this spring.</li>
-    <li><b>[Oct. 1, 2019]</b> Our work titled "Reducing overfitting by minimizing label information in weights" got accepted to NeurIPS'19 information theory and machine learning workshop.</li>
-    <li><b>[Sept. 3, 2019]</b> Our <a href="https://arxiv.org/abs/1706.03353">paper</a> "Fast structure learning with modular regularization" got accepted to NeurIPS'19 as a spotlight presentation.</li>
-    <li><b>[Aug. 15, 2019]</b> I will be the teaching assistant of CSCI 670: "advanced analysis of algorithms" taught by Prof. <a href="https://viterbi-web.usc.edu/~shanghua">Shang-Hua Teng</a> this fall.</li>
-</ul>
+<div class="pub-filter-bar" role="group" aria-label="Filter highlights">
+  <button type="button" class="pub-filter-btn highlights-filter-btn is-active" data-highlights-filter="recent" aria-pressed="true">Recent</button>
+  <button type="button" class="pub-filter-btn highlights-filter-btn" data-highlights-filter="all" aria-pressed="false">All</button>
 </div>
+
+<ul class="highlights-list highlights-list--recent">
+  <li data-recent="true"><b>[Apr 2026]</b> <a href="https://arxiv.org/abs/2410.03140">In-context Learning in Presence of Spurious Correlations</a> accepted at TMLR (with J2C certification, to be presented at NeurIPS 2026)!</li>
+  <li data-recent="true"><b>[Jan 2026]</b> <a href="https://arxiv.org/abs/2505.23648">Continuous Chain of Thought Enables Parallel Exploration and Reasoning</a> accepted at ICLR 2026!</li>
+  <li data-recent="true"><b>[Sept 2025]</b> <a href="https://arxiv.org/abs/2507.10524">Mixture-of-recursions: Learning dynamic recursive depths for adaptive token-level computation</a> accepted at NeurIPS 2025!</li>
+  <li data-recent="true"><b>[Summer 2025]</b> Hosted interns <a href="https://scholar.google.com/citations?user=-Mt1UfUAAAAJ&amp;hl=tr">M. Emrullah Ildiz</a> and <a href="https://scholar.google.com/citations?user=XzQRU3MAAAAJ&amp;hl=en">Zhiwei Xu</a>, and collaborated with intern <a href="https://hanseuljo.github.io/">Hanseul Cho</a>, on improved Transformer architectures (patent application filed) and in-context learning.</li>
+  <li data-recent="true"><b>[Jan 2025]</b> <a href="https://openreview.net/forum?id=WwpYSOkkCt">Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA</a> accepted at ICLR 2025!</li>
+  <li data-recent="true"><b>[Summer 2024]</b> Worked with 2 interns: <a href="https://ashertrockman.com/">Asher Trockman</a> and <a href="https://www.raymin0223.com/">Sangmin Bae</a>.</li>
+  <li data-recent="false"><b>[July 17, 2023]</b> Excited to share that I have joined Google NYC as a Research Scientist!</li>
+  <li data-recent="false"><b>[June 16, 2023]</b> I have graduated from USC with a PhD in Computer Science!</li>
+  <li data-recent="true"><b>[Feb 2023]</b> Presented my work <a href="/files/KAUST_Feb_2023_Presentation.pdf">[slides]</a> at <a href="https://cemse.kaust.edu.sa/ai/aii-symp-2023">Rising Stars in AI Symposium 2023</a> at KAUST in Saudi Arabia.</li>
+  <li data-recent="false"><b>[Jan 21, 2023]</b> Our <a href="https://openreview.net/forum?id=8jU7wy7N7mA">work</a> "Supervision Complexity and its Role in Knowledge Distillation" was accepted to ICLR 2023.</li>
+  <li data-recent="false"><b>[Aug 3, 2022]</b> Our <a href="https://arxiv.org/abs/2205.06915">work</a> "Formal limitations of sample-wise information-theoretic generalization bounds" was accepted to the 2022 IEEE Information Theory Workshop conference.</li>
+  <li data-recent="false"><b>[May 16, 2022]</b> Started a summer internship at Google Research, New York. Will be working with Ankit Singh Rawat and Aditya Menon.</li>
+  <li data-recent="false"><b>[March 2, 2022]</b> Our <a href="https://arxiv.org/abs/2111.13733">work</a> "Failure Modes of Domain Generalization Algorithms" was accepted to CVPR 2022 (Oral).</li>
+  <li data-recent="false"><b>[Sept. 28, 2021]</b> Our <a href="https://arxiv.org/abs/2110.01584v2">work</a> "Information-theoretic generalization bounds for black-box learning algorithms" was accepted to NeurIPS 2021.</li>
+  <li data-recent="false"><b>[May 17, 2021]</b> Started a summer internship at AWS Custom Labels team. Will be working with Alessandro Achille and Avinash Ravichandran.</li>
+  <li data-recent="false"><b>[Jan. 12, 2021]</b> Our <a href="https://arxiv.org/abs/2101.06640">work</a> "Estimating informativeness of samples with Smooth Unique Information" got accepted to ICLR 2021.</li>
+  <li data-recent="false"><b>[Oct. 20, 2020]</b> Received a free NeurIPS 2020 registration by making it to the list of the top 10% of high-scoring reviewers.</li>
+  <li data-recent="false"><b>[June 3, 2020]</b> Our <a href="https://arxiv.org/abs/2002.07933">work</a> "Improving generalization by controlling label-noise information in neural network weights" got accepted to ICML 2020.</li>
+  <li data-recent="false"><b>[May 18, 2020]</b> Starting a summer internship at AWS Custom Labels team. Going to work with Alessandro Achille, Avinash Ravichandran, and Orchid Majumder!</li>
+  <li data-recent="false"><b>[Jan. 3, 2020]</b> I will be TA-ing CSCI 270: "introduction to algorithms and theory of computing" taught by Prof. <a href="https://viterbi.usc.edu/directory/faculty/Shamsian/Shahriar">Shahriar Shamsian</a> this spring.</li>
+  <li data-recent="false"><b>[Oct. 1, 2019]</b> Our work titled "Reducing overfitting by minimizing label information in weights" got accepted to NeurIPS'19 information theory and machine learning workshop.</li>
+  <li data-recent="false"><b>[Sept. 3, 2019]</b> Our <a href="https://arxiv.org/abs/1706.03353">paper</a> "Fast structure learning with modular regularization" got accepted to NeurIPS'19 as a spotlight presentation.</li>
+  <li data-recent="false"><b>[Aug. 15, 2019]</b> I will be the teaching assistant of CSCI 670: "advanced analysis of algorithms" taught by Prof. <a href="https://viterbi-web.usc.edu/~shanghua">Shang-Hua Teng</a> this fall.</li>
+</ul>
 
 ## Publications
 
