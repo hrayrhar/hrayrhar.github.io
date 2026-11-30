@@ -108,6 +108,10 @@
   paper_url: "https://arxiv.org/abs/2410.18779"
   paper_label: "paper"
   bibtex: "/files/bibtex/salt.bib"
+  tldr: >
+    Uses a pretrained small language model (SLM) for early-stage soft-label supervision and informative
+    data selection during LLM pretraining, backed by a statistical bias–variance framework and 1.5B →
+    2.8B experiments on the Pile.
   abstract: >
     A primary challenge in large language model (LLM) development is their onerous pre-training cost.
     Typically, such pre-training involves optimizing a self-supervised objective (such as next-token
@@ -135,6 +139,10 @@
   paper_url: "https://arxiv.org/abs/2410.11135"
   paper_label: "paper"
   bibtex: "/files/bibtex/mimetic.bib"
+  tldr: >
+    Introduces a structured weight initialization that aligns state-space layer dynamics with attention
+    maps, substantially improving Mamba's ability to learn copying and associative recall from scratch
+    without increasing state size.
   abstract: >
     Recent work has shown that state space models such as Mamba are significantly worse than
     Transformers on recall-based tasks due to the fact that their state size is constant with respect to
@@ -158,6 +166,10 @@
     - label: "code"
       url: "https://github.com/YerevaNN/incontext_spurious"
   bibtex: "/files/bibtex/icl.bib"
+  tldr: >
+    Studies training Transformer in-context learners on classification tasks with spurious features,
+    showing why naive meta-training memorizes tasks and proposing group-balanced training plus synthetic
+    multi-task meta-training for OOD generalization.
   abstract: >
     Large language models exhibit a remarkable capacity for in-context learning, where they learn to
     solve tasks given a few examples. Recent work has shown that transformers can be trained to perform
@@ -181,6 +193,10 @@
   paper_url: "https://arxiv.org/abs/2303.01598"
   paper_label: "paper"
   bibtex: "/files/bibtex/meta-learning.bib"
+  tldr: >
+    Introduces a piecewise power law (PPL) with meta-learned parameters and confidence bounds for the
+    few-shot-to-high-shot transition, improving performance estimation by 33–37% and cutting data
+    over-estimation by 76–91% across 26 vision datasets.
   abstract: >
     We propose an approach to estimate the number of samples required for a model to reach a target
     performance. We find that the power law, the de facto principle to estimate model performance, leads
@@ -230,6 +246,10 @@
   paper_url: "https://arxiv.org/abs/2205.06915"
   paper_label: "arXiv"
   bibtex: "/files/bibtex/sample-wise-it-bounds.bib"
+  tldr: >
+    Proves via an explicit counterexample that sample-wise information-theoretic bounds (depending on
+    single-example mutual information) cannot exist for PAC-Bayes, single-draw, or expected squared
+    generalization gaps, while showing pairwise bounds do exist.
   abstract: >
     Some of the tightest information-theoretic generalization bounds depend on the average information
     between the learned hypothesis and a <i>single</i> training example. However, these sample-wise
@@ -304,6 +324,10 @@
     - label: "code"
       url: "https://github.com/awslabs/aws-cv-unique-information"
   bibtex: "/files/bibtex/sample-info.bib"
+  tldr: >
+    Defines Smooth Unique Information in weight and function space to quantify how much an individual
+    example informs a trained network, using linearized NTK approximations for corrupted-example
+    detection, data-source comparison, and dataset summarization.
   abstract: >
     We define a notion of information that an individual sample provides to the training of a neural
     network, and we specialize it to measure both how much a sample informs the final weights and how
@@ -326,6 +350,10 @@
     - label: "code"
       url: "https://github.com/hrayrhar/limit-label-memorization"
   bibtex: "/files/bibtex/limit.bib"
+  tldr: >
+    Shows that minimizing conditional mutual information between network weights and labels given
+    inputs, <i>I</i>(<i>w</i>; <i>y</i> | <i>x</i>), mitigates label-noise memorization, and introduces
+    an auxiliary gradient-prediction network (LIMIT) to improve robustness under noisy labels.
   abstract: >
     In the presence of noisy or incorrect labels, neural networks have the undesirable tendency to
     memorize information about the noise. We show that one can prevent memorization and improve
@@ -349,6 +377,10 @@
     - label: "code"
       url: "https://github.com/hrayrhar/T-CorEx"
   bibtex: "/files/bibtex/linearcorex.bib"
+  tldr: >
+    Introduces linear CorEx, an information-theoretic latent factor model that recovers modular
+    structure in linear time with respect to observed variables and scales well in high-dimensional,
+    undersampled regimes.
   abstract: >
     We introduce a method, called linear CorEx, for learning latent factors such that the joint
     probability distribution becomes close to being a modular latent factor model (shown in the
@@ -368,6 +400,10 @@
     - label: "code"
       url: "https://github.com/hrayrhar/T-CorEx"
   bibtex: "/files/bibtex/tcorex.bib"
+  tldr: >
+    Extends linear CorEx to multivariate time series (T-CorEx) via smoothly varying latent factor models
+    across time periods, enabling fast covariance estimation, clustering, and change-point detection on
+    up to 10<sup>5</sup> variables.
   abstract: >
     In this work we extend linear CorEx to work with temporal data. The main method -- T-CorEx -- takes
     multivariate time series, divided into time periods and models the data of each time period with an
@@ -389,6 +425,10 @@
     - label: "code"
       url: "https://github.com/samihaija/mixhop"
   bibtex: "/files/bibtex/mixhop.bib"
+  tldr: >
+    Introduces MixHop, a graph convolutional layer that mixes feature representations across multiple
+    neighborhood hop distances with sparsity regularization, capturing higher-order graph structure
+    without extra memory or computational overhead.
   abstract: >
     This paper proposes a new graph convolutional network (GCN), called MixHop, that in contrast to the
     vanilla GCN is able to learn a general class of neighborhood mixing relationships. MixHop requires
@@ -431,6 +471,10 @@
   paper_url: "https://arxiv.org/abs/1710.03839"
   paper_label: "arXiv"
   bibtex: "/files/bibtex/synergy.bib"
+  tldr: >
+    Formalizes informational synergy as an obstacle to disentangled representation learning, derives
+    closed-form synergy objectives, and introduces Minimally Synergistic (MinSyn) representations that
+    disentangle factors where statistical-independence methods fail.
   abstract: >
     If the factors comprising a representation allow us to make accurate predictions about our system,
     but obscuring any subset of the factors destroys our ability to make predictions, we say that the
