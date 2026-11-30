@@ -8,9 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-<head>
-  <link rel="stylesheet" href="/assets/css/custom.css">
-</head>
 I am a Senior Research Scientist at Google DeepMind (GenAI), advancing the frontiers of large language models through novel architectures and efficient pretraining strategies.
 My work at Google has included extending model context length by over 30x, contributing to the Gemini Nano models, and enhancing YouTube search with state-of-the-art AI. More broadly, I am interested in in-context learning, long context, length generalization, and reasoning capabilities of LLMs.
 
@@ -22,6 +19,7 @@ When I'm not training models, I enjoy reading, cinema, playing pool, and explori
 - **\[Jan 2026\]** [Continuous Chain of Thought Enables Parallel Exploration and Reasoning](https://arxiv.org/abs/2505.23648) accepted at ICLR 2026!
 - **\[Sept 2025\]** [Mixture-of-recursions: Learning dynamic recursive depths for adaptive token-level computation](https://arxiv.org/abs/2507.10524) accepted at NeurIPS 2025!
 - **\[Summer 2025\]** Hosted interns [M. Emrullah Ildiz](https://scholar.google.com/citations?user=-Mt1UfUAAAAJ&hl=tr) and [Zhiwei Xu](https://scholar.google.com/citations?user=XzQRU3MAAAAJ&hl=en), and collaborated with intern [Hanseul Cho](https://hanseuljo.github.io/), on improved Transformer architectures (patent application filed) and in-context learning.
+- **\[Jan 2025\]** [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://openreview.net/forum?id=WwpYSOkkCt) accepted at ICLR 2025!
 - **\[Summer 2024\]** Worked with 2 interns: [Asher Trockman](https://ashertrockman.com/) and [Sangmin Bae](https://www.raymin0223.com/).
 - **\[Feb, 2023\]** Presented my work [\[slides\]](/files/KAUST_Feb_2023_Presentation.pdf) at [Rising Stars in AI Symposium 2023](https://cemse.kaust.edu.sa/ai/aii-symp-2023) at KAUST in Saudi Arabia.
 
@@ -33,7 +31,7 @@ When I'm not training models, I enjoy reading, cinema, playing pool, and explori
     <li><b>[Jan 21, 2023]</b> Our <a href="https://openreview.net/forum?id=8jU7wy7N7mA">work</a>  "Supervision Complexity and its Role in Knowledge Distillation" was accepted to ICLR 2023.</li>
     <li><b>[Aug 3, 2022]</b> Our <a href="https://arxiv.org/abs/2205.06915">work</a>  "Formal limitations of sample-wise information-theoretic generalization bounds" was accepted to the 2022 IEEE Information Theory Workshop conference.</li>
     <li><b>[May 16, 2022]</b> Started a summer internship at Google Research, New York. Will be working with Ankit Singh Rawat and Aditya Menon.</li>
-    <li><b>[March 2, 2022]</b> Our <a href="https://arxiv.org/abs/2111.13733">work</a> "Failure Modes of Domain Generalization Algorithms" was accepted to CVPR 2022.</li>
+    <li><b>[March 2, 2022]</b> Our <a href="https://arxiv.org/abs/2111.13733">work</a> "Failure Modes of Domain Generalization Algorithms" was accepted to CVPR 2022 (Oral).</li>
     <li><b>[Sept. 28, 2021]</b> Our <a href="https://arxiv.org/abs/2110.01584v2">work</a> "Information-theoretic generalization bounds for black-box learning algorithms" was accepted to NeurIPS 2021.</li>
     <li><b>[May 17, 2021]</b> Started a summer internship at AWS Custom Labels team. Will be working with Alessandro Achille and Avinash Ravichandran.</li>
     <li><b>[Jan. 12, 2021]</b> Our <a href="https://arxiv.org/abs/2101.06640">work</a> "Estimating informativeness of samples with Smooth Unique Information" got accepted to ICLR 2021.</li>
