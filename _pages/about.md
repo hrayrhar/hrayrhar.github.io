@@ -1,6 +1,6 @@
 ---
 permalink: /
-excerpt: "Senior Research Scientist at Google DeepMind working on large language model architectures, efficient pretraining, long context, and reasoning."
+excerpt: "Senior Research Scientist at Google DeepMind working on pretraining of the Gemini model family."
 title: About me
 author_profile: true
 redirect_from: 
@@ -8,11 +8,18 @@ redirect_from:
   - /about.html
 ---
 
-I am a Senior Research Scientist at Google DeepMind (GenAI), advancing the frontiers of large language models through novel architectures and efficient pretraining strategies.
-My work at Google has included extending model context length by over 30x, contributing to the Gemini Nano models, and enhancing YouTube search with state-of-the-art AI. More broadly, I am interested in in-context learning, long context, length generalization, and reasoning capabilities of LLMs.
+I am a Senior Research Scientist at Google DeepMind (GenAI) in New York, working on pretraining of the Gemini model family.
 
-I obtained my Ph.D. in Computer Science from the University of Southern California, where I was fortunate to be advised by [Aram Galstyan](https://www.isi.edu/people/galstyan/about) and [Greg Ver Steeg](https://www.isi.edu/people/gregv/about). My [thesis](https://arxiv.org/abs/2306.15918) was on information stored in neural network weights or activations, and its connections to generalization, memorization, stability and learning dynamics. Prior to USC, I received my M.S. and B.S. degrees in Applied Mathematics and Computer Science from Yerevan State University.
-When I'm not training models, I enjoy reading, cinema, playing pool, and exploring NYC.
+Previously, I earned my Ph.D. in Computer Science from the University of Southern California, advised by [Aram Galstyan](https://www.isi.edu/people/galstyan/about) and [Greg Ver Steeg](https://www.isi.edu/people/gregv/about). My [dissertation](https://arxiv.org/abs/2306.15918) investigated the information stored in neural network weights and activations and its connections to generalization, memorization, stability, and learning dynamics. Before USC, I received my M.S. and B.S. degrees in Applied Mathematics and Computer Science from Yerevan State University. Outside of research, I enjoy reading, swimming, playing pool, and exploring NYC.
+
+## Industry Research & Impact
+
+Much of my work at Google DeepMind focuses on proprietary foundation model architectures and production launches that are not published externally:
+
+- **Gemini Pretraining & Architecture:** Core contributor to architecture research across the Gemini model family, including contributions to the **Gemini 4** series and **Gemini Nano** on-device models.
+- **Long-Context Generalization:** Designed length-generalization techniques extending LLM context lengths by over 30×.
+- **YouTube Search Launches:** Developed and landed multiple modeling improvements powering YouTube Search.
+- **Mentoring & Patents:** Hosted and mentored Ph.D. interns on LLM research projects, resulting in NeurIPS/ICLR publications as well as competitive unpublished work and filed patent applications.
 
 ## Highlights
 
