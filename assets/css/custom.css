@@ -1,18 +1,113 @@
+.pub-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.75em 0 1.25em;
+}
+
+.pub-filter-btn {
+    appearance: none;
+    background: #f3f5f7;
+    color: #334155;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    padding: 0.35em 0.85em;
+    font-size: 0.85em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-filter-btn:hover {
+    background: #e6ebf1;
+}
+
+.pub-filter-btn.is-active {
+    background: #2f7f93;
+    color: #ffffff;
+    border-color: #2f7f93;
+}
+
+.pub-full-page-link {
+    margin-left: auto;
+    font-size: 0.85em;
+    text-decoration: none;
+}
+
+.paper-list--selected .paper-entry[data-selected="false"] {
+    display: none;
+}
+
+.paper-entry {
+    padding: 1.25em 0;
+    border-bottom: 1px solid #e6e8eb;
+}
+
+.paper-entry:first-child {
+    padding-top: 0.5em;
+}
+
 .paper-image-text-pair {
-  overflow: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.15em;
 }
+
 .paper-image {
-    float: left;
-    width: 250px;
-    padding-right: 10px;
+    flex: 0 0 210px;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #eceff2;
+    border-radius: 4px;
 }
+
 .paper-text {
+    flex: 1 1 auto;
+    min-width: 0;
 }
-@media (max-width: 500px) {
-    .paper-text {
-        float: left;
+
+.paper-authors,
+.paper-title,
+.paper-meta {
+    line-height: 1.45;
+}
+
+.paper-meta {
+    margin-bottom: 0.65em;
+}
+
+.paper-honor {
+    display: inline-block;
+    margin-left: 0.25em;
+    padding: 0.05em 0.45em;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: #9a3412;
+    background: #ffedd5;
+    border: 1px solid #fed7aa;
+    border-radius: 4px;
+    vertical-align: baseline;
+}
+
+@media (max-width: 640px) {
+    .paper-image-text-pair {
+        flex-direction: column;
+    }
+
+    .paper-image {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .pub-full-page-link {
+        margin-left: 0;
+        width: 100%;
     }
 }
+
 .paper-short-summary {
     font-size: 0.85em;
 }
