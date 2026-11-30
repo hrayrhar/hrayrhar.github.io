@@ -18,8 +18,10 @@ I obtained my Ph.D. in Computer Science from the University of Southern Californ
 When I'm not training models, I enjoy reading, cinema, playing pool, and exploring NYC.
 
 ## Recent Highlights
+- **\[Apr 2026\]** [In-context Learning in Presence of Spurious Correlations](https://arxiv.org/abs/2410.03140) accepted at TMLR (with J2C certification, to be presented at NeurIPS 2026)!
+- **\[Jan 2026\]** [Continuous Chain of Thought Enables Parallel Exploration and Reasoning](https://arxiv.org/abs/2505.23648) accepted at ICLR 2026!
 - **\[Sept 2025\]** [Mixture-of-recursions: Learning dynamic recursive depths for adaptive token-level computation](https://arxiv.org/abs/2507.10524) accepted at NeurIPS 2025!
-- **\[Summer 2025\]** Hosted interns [M. Emrullah ILDIZ](https://scholar.google.com/citations?user=-Mt1UfUAAAAJ&hl=tr) and [Zhiweu Xu](https://scholar.google.com/citations?user=XzQRU3MAAAAJ&hl=en). Worked with another intern: [Hanseul Cho](https://hanseuljo.github.io/). Expect exciting research on improved transformer architecture and in-context learning!
+- **\[Summer 2025\]** Hosted interns [M. Emrullah Ildiz](https://scholar.google.com/citations?user=-Mt1UfUAAAAJ&hl=tr) and [Zhiwei Xu](https://scholar.google.com/citations?user=XzQRU3MAAAAJ&hl=en), and collaborated with intern [Hanseul Cho](https://hanseuljo.github.io/), on improved Transformer architectures (patent application filed) and in-context learning.
 - **\[Summer 2024\]** Worked with 2 interns: [Asher Trockman](https://ashertrockman.com/) and [Sangmin Bae](https://www.raymin0223.com/).
 - **\[Feb, 2023\]** Presented my work [\[slides\]](/files/KAUST_Feb_2023_Presentation.pdf) at [Rising Stars in AI Symposium 2023](https://cemse.kaust.edu.sa/ai/aii-symp-2023) at KAUST in Saudi Arabia.
 
