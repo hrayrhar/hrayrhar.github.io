@@ -415,7 +415,7 @@
 
 - title: "MixHop: Higher-order graph convolution architectures via sparsified neighborhood mixing"
   authors: "Sami Abu-El-Haija, Bryan Perozzi, Amol Kapoor, Nazanin Alipourfard, Kristina Lerman, <i>Hrayr Harutyunyan</i>, Greg Ver Steeg, Aram Galstyan"
-  venue: "ICML'19"
+  venue: "ICML 2019"
   selected: false
   image: "/images/mixhop.png"
   alt: "mixhop architecture"
@@ -438,7 +438,7 @@
 
 - title: "Multitask learning and benchmarking with clinical time series data"
   authors: "<i>Hrayr Harutyunyan</i>, Hrant Khachatrian, David Kale, Greg Ver Steeg, Aram Galstyan"
-  venue: "Nature, Scientific data 6 (1), 96"
+  venue: "Nature Scientific Data 2019"
   selected: true
   image: "/images/mimic.png"
   alt: "mimic benchmarking"
@@ -464,7 +464,7 @@
 
 - title: "Disentangled representations via synergy minimization"
   authors: "Greg Ver Steeg, Rob Brekelmans, <i>Hrayr Harutyunyan</i>, Aram Galstyan"
-  venue: "Allerton'17"
+  venue: "Allerton 2017"
   selected: false
   image: "/images/synergy.png"
   alt: "disentangling via synergy minimization"
