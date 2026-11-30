@@ -19,5 +19,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     bindFilterGroup('[data-highlights-filter]', '.highlights-list', 'data-highlights-filter', 'recent', 'highlights-list--recent');
-    bindFilterGroup('[data-pub-filter]', '.paper-list', 'data-pub-filter', 'selected', 'paper-list--selected');
 });

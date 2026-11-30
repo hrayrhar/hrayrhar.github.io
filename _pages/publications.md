@@ -11,4 +11,4 @@ author_profile: true
 You can also find my articles on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.
 {% endif %}
 
-{% include paper-list.html filterable=false %}
+{% include paper-list.html %}

@@ -29,16 +29,6 @@
     border-color: #2f7f93;
 }
 
-.pub-full-page-link {
-    margin-left: auto;
-    font-size: 0.85em;
-    text-decoration: none;
-}
-
-.paper-list--selected .paper-entry[data-selected="false"] {
-    display: none;
-}
-
 .highlights-list {
     margin-top: 0.25em;
 }
@@ -108,11 +98,6 @@
         flex: 0 0 auto;
         width: 100%;
         max-width: 280px;
-    }
-
-    .pub-full-page-link {
-        margin-left: 0;
-        width: 100%;
     }
 }
 

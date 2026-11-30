@@ -47,6 +47,8 @@ When I'm not training models, I enjoy reading, cinema, playing pool, and explori
   <li data-recent="false"><b>[Aug. 15, 2019]</b> I will be the teaching assistant of CSCI 670: "advanced analysis of algorithms" taught by Prof. <a href="https://viterbi-web.usc.edu/~shanghua">Shang-Hua Teng</a> this fall.</li>
 </ul>
 
-## Publications
+## Selected Publications
 
-{% include paper-list.html filterable=true %}
+See the [full list of publications](/publications/) or [Google Scholar](https://scholar.google.com/citations?user=GaCGz8wAAAAJ&hl=en).
+
+{% include paper-list.html selected_only=true %}
