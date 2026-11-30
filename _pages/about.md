@@ -50,11 +50,12 @@ When I'm not training models, I enjoy reading, cinema, playing pool, and explori
 <div class="paper-image-text-pair">
 <img class="paper-image" src="/images/mor.png" alt="MoR">
 <div class="paper-text">
-Sangmin Bae, Yujin Kim, Reza Bayat, Sungnyun Kim, Jiyoun Ha, Tal Schuster, Adam Fisch, <i>Hrayr Harutyunyan</i>,, Ziwei Ji, Aaron Courville, Se-Young Yun
+Sangmin Bae, Yujin Kim, Reza Bayat, Sungnyun Kim, Jiyoun Ha, Tal Schuster, Adam Fisch, <i>Hrayr Harutyunyan</i>, Ziwei Ji, Aaron Courville, Se-Young Yun
  <br>
   <b>Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation</b>
   <br>
-  NeurIPS 2025, [<a href="https://arxiv.org/abs/2507.10524?">paper</a>,
+  NeurIPS 2025, [<a href="https://arxiv.org/abs/2507.10524">paper</a>,
+  <a href="https://github.com/raymin0223/mixture_of_recursions">code</a>,
   <a href="/files/bibtex/mor.bib" target="_self">bibTeX</a>]
   <br><br>
   <div class="paper-short-summary">
@@ -72,7 +73,8 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
  <br>
   <b>Continuous Chain of Thought Enables Parallel Exploration and Reasoning</b>
   <br>
-  ICML 2025 TokShop Workshop, [<a href="https://arxiv.org/abs/2505.23648?">paper</a>,
+  ICLR 2026, [<a href="https://arxiv.org/abs/2505.23648">paper</a>,
+  <a href="https://github.com/alperengozeten/CoT2">code</a>,
   <a href="/files/bibtex/cot2.bib" target="_self">bibTeX</a>]
   <br><br>
   <div class="paper-short-summary">
@@ -144,7 +146,8 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
  <br>
   <b>In-context Learning in Presence of Spurious Correlations</b>
   <br>
-  Under review at TMLR, [<a href="https://arxiv.org/abs/2410.03140">paper</a>,
+  TMLR 2026, [<a href="https://arxiv.org/abs/2410.03140">paper</a>,
+  <a href="https://github.com/YerevaNN/incontext_spurious">code</a>,
   <a href="/files/bibtex/icl.bib" target="_self">bibTeX</a>]
   <br><br>
   <div class="paper-short-summary">
@@ -198,7 +201,7 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
  <br>
   <b>Failure Modes of Domain Generalization Algorithms</b>
   <br>
-  CVPR 2021 [<a href="https://arxiv.org/abs/2111.13733">arXiv</a>,
+  CVPR 2022 (Oral) [<a href="https://arxiv.org/abs/2111.13733">arXiv</a>,
   code <a href="https://github.com/YerevaNN/dom-gen-failure-modes">1</a> <a href="https://github.com/TigranGalstyan/wilds">2</a>,
   <a href="/files/bibtex/dom-gen.bib" target="_self">bibTeX</a>]
   <br><br>
@@ -281,8 +284,8 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
   <br>
   <b>Fast structure learning with modular regularization</b>
   <br>
-  NeurIPS'19 [<a href="https://arxiv.org/abs/1905.13276">arXiv</a>,
-  <a href="https://github.com/Harhro94/T-CorEx">code</a>,
+  NeurIPS 2019 (Spotlight) [<a href="https://arxiv.org/abs/1706.03353">arXiv</a>,
+  <a href="https://github.com/hrayrhar/T-CorEx">code</a>,
   <a href="/files/bibtex/linearcorex.bib" target="_self">bibTeX</a>]
   <br><br>
   <div class="paper-short-summary">
@@ -306,7 +309,7 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
   <b>Efficient Covariance Estimation from Temporal Data</b>
   <br>
   arXiv preprint [<a href="https://arxiv.org/abs/1905.13276">arXiv</a>,
-  <a href="https://github.com/Harhro94/T-CorEx">code</a>,
+  <a href="https://github.com/hrayrhar/T-CorEx">code</a>,
   <a href="/files/bibtex/tcorex.bib" target="_self">bibTeX</a>]
   <br><br>
   <div class="paper-short-summary">
@@ -327,7 +330,7 @@ Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, <i>Hrayr Harutyunyan</i
 <div class="paper-image-text-pair">
 <img class="paper-image" src="/images/mixhop.png" alt="mixhop architecture">
 <div class="paper-text">
-  Sami Abu-El-Haija, Bryan Perozzi, Amol Kapoor, <i>Hrayr Harutyunyan</i>, Nazanin Alipourfard, Kristina Lerman, Greg Ver Steeg, Aram Galstyan
+  Sami Abu-El-Haija, Bryan Perozzi, Amol Kapoor, Nazanin Alipourfard, Kristina Lerman, <i>Hrayr Harutyunyan</i>, Greg Ver Steeg, Aram Galstyan
   <br>
   <b>Mixhop: Higher-order graph convolution architectures via sparsified neighborhood mixing</b>
   <br>
